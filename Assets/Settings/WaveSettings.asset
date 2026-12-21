@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66ec0ad180e99264fa1d13ab79defa26, type: 3}
+  m_Name: WaveSettings
+  m_EditorClassIdentifier: Assembly-CSharp::HandsOffMyPlanet.Gameplay.WaveSettings
+  waves:
+  - aliens: 15
+    bosses: 0
+    interval: 1.5
+    maxAlive: 10
+    spawnGapMin: 15
+    spawnGapMax: 20
+    healthMultiplier: 1
+    speedMultiplier: 1
+    damageMultiplier: 1
+    escapeAfter: 3
+    extraFalls: 0
+    items:
+    - itemId: Turret_2
+      count: 2
+    - itemId: Turret_3
+      count: 2
+    - itemId: Turret_4
+      count: 0
+    - itemId: Turret_1
+      count: 0
+    - itemId: Fence
+      count: 10
+  - aliens: 20
+    bosses: 0
+    interval: 1.5
+    maxAlive: 10
+    spawnGapMin: 15
+    spawnGapMax: 20
+    healthMultiplier: 1
+    speedMultiplier: 1
+    damageMultiplier: 1
+    escapeAfter: 2.5
+    extraFalls: 1
+    items:
+    - itemId: Turret_2
+      count: 2
+    - itemId: Turret_3
+      count: 2
+    - itemId: Turret_4
+      count: 1
+    - itemId: Turret_1
+      count: 0
+    - itemId: Fence
+      count: 20
+  - aliens: 25
+    bosses: 1
+    interval: 1
+    maxAlive: 10
+    spawnGapMin: 10
+    spawnGapMax: 15
+    healthMultiplier: 1.5
+    speedMultiplier: 1
+    damageMultiplier: 1
+    escapeAfter: 2
+    extraFalls: 1
+    items:
+    - itemId: Turret_2
+      count: 2
+    - itemId: Turret_3
+      count: 2
+    - itemId: Turret_4
+      count: 2
+    - itemId: Turret_1
+      count: 0
+    - itemId: Fence
+      count: 30
+  - aliens: 35
+    bosses: 2
+    interval: 1
+    maxAlive: 15
+    spawnGapMin: 10
+    spawnGapMax: 15
+    healthMultiplier: 1.5
+    speedMultiplier: 1
+    damageMultiplier: 1.5
+    escapeAfter: 1.5
+    extraFalls: 1
+    items:
+    - itemId: Turret_2
+      count: 2
+    - itemId: Turret_3
+      count: 2
+    - itemId: Turret_4
+      count: 2
+    - itemId: Turret_1
+      count: 1
+    - itemId: Fence
+      count: 40
+  - aliens: 45
+    bosses: 3
+    interval: 1
+    maxAlive: 15
+    spawnGapMin: 10
+    spawnGapMax: 15
+    healthMultiplier: 2
+    speedMultiplier: 1
+    damageMultiplier: 1.5
+    escapeAfter: 1
+    extraFalls: 2
+    items:
+    - itemId: Turret_2
+      count: 3
+    - itemId: Turret_3
+      count: 3
+    - itemId: Turret_4
+      count: 2
+    - itemId: Turret_1
+      count: 2
+    - itemId: Fence
+      count: 50

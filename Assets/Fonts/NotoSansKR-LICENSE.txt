@@ -1,0 +1,4 @@
+Noto Sans KR (NotoSansKR-VF.ttf)
+Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+Licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org
+The font may be bundled with the game; it may not be sold on its own.
